@@ -1,0 +1,77 @@
+Caliper - Aetherion App Licence, v1.0
+Copyright (c) 2026 Aetherion Substrata Ltd (England and Wales, company no. 17305681).
+All rights reserved.
+
+This is the licence for Caliper: the app, its builds, pages and documentation
+(the "Software"). The Software is licensed, not sold. It is not open source.
+Plain English is used on purpose; these terms govern.
+
+------------------------------------------------------------------------
+1. WHAT YOU MAY DO
+------------------------------------------------------------------------
+You may download the Software from our official pages, install it and use it,
+free of charge. What you generate with it is yours to
+use, including in paid work.
+
+------------------------------------------------------------------------
+2. WHAT NOBODY MAY DO without written permission
+------------------------------------------------------------------------
+  (a) copy, republish, host, share or redistribute the Software, except for
+      the copies you need to install it, use it and back it up;
+  (b) change it, or make or offer anything built from it;
+  (c) sell, rent, lease or sublicense it, or put it inside something you
+      provide to others;
+  (d) take it apart, decompile it or reverse engineer it;
+  (e) remove or alter any copyright, licence or ownership notice;
+  (f) use the names "Caliper", "Aetherion" or "Aetherion Substrata" to
+      suggest that we endorse you.
+
+For any of these, ask us first: hello@aetherionsubstrata.xyz
+
+------------------------------------------------------------------------
+3. NO AI TRAINING
+------------------------------------------------------------------------
+Nobody may train AI on the Software. This licence gives no permission for
+it, to anyone, for any reason.
+
+"AI training" means using any part of the Software to train, fine-tune,
+distil, test or improve an AI model, or to build a dataset for one.
+
+AI training on the Software needs its own written licence from us, signed
+before the training starts. The price of that licence is 100 million US
+dollars, which is what we value it at. Any company that trains AI on the
+Software, or has it done for them, takes that licence at that price and owes
+it from the day the training starts. If you are an individual, that price
+does not apply to you, but the training is still not allowed.
+
+This section applies everywhere in the world. We can bring a claim about AI
+training in the courts of any country we choose.
+
+------------------------------------------------------------------------
+4. PARTS MADE BY OTHERS
+------------------------------------------------------------------------
+Caliper includes no model weights. You bring your own model, and its own
+licence applies to it. See NOTICE.
+
+------------------------------------------------------------------------
+5. EARLIER VERSIONS
+------------------------------------------------------------------------
+Copies we released before 30 December 2026 under the Apache License 2.0 keep
+that licence. This licence covers everything from that date on.
+
+------------------------------------------------------------------------
+6. OWNERSHIP AND ENDING
+------------------------------------------------------------------------
+Aetherion Substrata Ltd keeps all rights not given here, including patent
+rights. This licence ends by itself if you break it; you must then stop using
+the Software and delete your copies.
+
+------------------------------------------------------------------------
+7. NO WARRANTY
+------------------------------------------------------------------------
+The Software is provided "as is", without warranty of any kind. To the extent
+the law allows, we are not liable for loss arising from its use. Nothing here
+limits liability, or takes away a right, that the law says cannot be limited
+or removed.
+
+The law of England and Wales applies.

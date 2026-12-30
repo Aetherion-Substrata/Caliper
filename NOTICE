@@ -1,0 +1,13 @@
+Caliper
+Copyright 2026 Aetherion Substrata Ltd
+
+This product includes no model weights.
+
+To run it you supply your own copy of a base model. The engine was built and
+measured against:
+
+    Qwen2.5-14B-Instruct
+    Copyright 2024 Alibaba Cloud
+    Licensed under the Apache License, Version 2.0
+
+Alibaba Cloud does not endorse this product.
